@@ -1,0 +1,5 @@
+{
+  "name": "AI HR Screener",
+  "description": "An HR screening app that allows users to upload CVs, match them against saved job profiles, and get AI-powered scores and summaries.",
+  "requestFramePermissions": []
+}
